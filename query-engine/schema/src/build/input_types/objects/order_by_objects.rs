@@ -1,9 +1,10 @@
 use std::borrow::Cow;
 
-use super::*;
 use constants::{aggregations, ordering};
-use output_types::aggregation;
 use prisma_models::prelude::ParentContainer;
+
+use crate::build::input_types::*;
+use crate::build::output_types::aggregation;
 
 #[derive(Debug, Default, Clone, Copy)]
 pub(crate) struct OrderByOptions {
